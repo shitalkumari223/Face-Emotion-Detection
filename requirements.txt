@@ -1,0 +1,8 @@
+
+Flask
+tensorflow
+opencv-python
+numpy
+Pillow
+scikit-learn
+matplotlib

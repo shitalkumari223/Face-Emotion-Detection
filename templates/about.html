@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About - Facial Emotion Detection</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">FaceEmotion</div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+    </nav>
+</header>
+
+<main class="about-container">
+
+    <h1>About Facial Emotion Detection System</h1>
+
+    <p>
+        Facial Emotion Detection System is a machine learning
+        based project that analyzes facial expressions from
+        images captured through a webcam or uploaded from a gallery.
+    </p>
+
+    <h2>Project Objective</h2>
+
+    <p>
+        The main objective is to detect visible facial expressions
+        using a Convolutional Neural Network (CNN) model.
+    </p>
+
+    <h2>Technologies Used</h2>
+
+    <ul>
+        <li>Python</li>
+        <li>Flask</li>
+        <li>TensorFlow and Keras</li>
+        <li>Convolutional Neural Network (CNN)</li>
+        <li>OpenCV</li>
+        <li>HTML, CSS and JavaScript</li>
+    </ul>
+
+    <h2>Dataset</h2>
+
+    <p>
+        The project uses the FER-2013 facial expression dataset.
+        It contains seven expression categories.
+    </p>
+
+    <ul>
+        <li>Angry</li>
+        <li>Disgust</li>
+        <li>Fear</li>
+        <li>Happy</li>
+        <li>Neutral</li>
+        <li>Sad</li>
+        <li>Surprise</li>
+    </ul>
+
+    <h2>Working Process</h2>
+
+    <ol>
+        <li>User captures a photo or uploads an image.</li>
+        <li>OpenCV detects the face in the image.</li>
+        <li>The detected face is converted to grayscale.</li>
+        <li>The face is resized to 48 by 48 pixels.</li>
+        <li>The trained CNN model predicts the expression.</li>
+        <li>The predicted category and confidence are displayed.</li>
+    </ol>
+
+    <h2>Limitations</h2>
+
+    <p>
+        The system classifies visible facial expressions.
+        It cannot confirm a person's actual emotions or mental state.
+        Detection may also be affected by lighting, image quality,
+        face angle and the dataset's limitations.
+    </p>
+
+    <a class="back-link" href="/">Back to Home</a>
+
+</main>
+
+<footer>
+    <p>Facial Emotion Detection System</p>
+</footer>
+
+</body>
+</html>

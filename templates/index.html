@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Facial Emotion Detection</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">FaceEmotion</div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Facial Emotion Detection System</h1>
+
+    <p>
+        Detect facial expressions using Machine Learning,
+        CNN and OpenCV.
+    </p>
+</section>
+
+<main class="container">
+
+    <section class="panel">
+        <h2>Camera Detection</h2>
+
+        <video id="video" autoplay playsinline></video>
+
+        <canvas id="canvas" hidden></canvas>
+
+        <div class="button-group">
+            <button id="startCamera">Start Camera</button>
+            <button id="captureBtn">Capture & Detect</button>
+            <button id="stopCamera">Stop Camera</button>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Upload Image</h2>
+
+        <input
+            type="file"
+            id="imageInput"
+            accept="image/png,image/jpeg"
+        >
+
+        <img id="preview" alt="Selected image preview">
+
+        <button id="uploadBtn">Detect Emotion</button>
+    </section>
+
+    <p id="errorMessage" class="error"></p>
+
+    <section id="resultSection" class="panel" hidden>
+        <h2>Detection Results</h2>
+        <div id="faceResults"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Facial Emotion Detection System</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/camera.js') }}"></script>
+
+</body>
+</html>
